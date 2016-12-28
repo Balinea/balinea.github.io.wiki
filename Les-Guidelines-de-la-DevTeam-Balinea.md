@@ -9,7 +9,7 @@ Les différents "documents" présentés ci-dessous ont pour vocation :
 
 ## Liste des documents
 
-* Workflow de développement
+* [Workflow](https://github.com/Balinea/balinea.github.io/wiki/Guidelines-:-Le-workflow)
 * PHP & Symfony
 * Node & NPM
 * LESS
