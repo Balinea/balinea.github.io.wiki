@@ -1,5 +1,3 @@
-# Les Guidelines de la DevTeam Balinea
-
 _Bonnes pratiques, recommandations et need-to-know pour le DevTeam Balinea (balinea.github.io)_
 
 Les différents "documents" présentés ci-dessous ont pour vocation :
